@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMAIR TANVEER | MERN Stack Architect</title>
+
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;900&family=Space+Grotesk:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+
+<body>
+
+    <canvas id="canvas-3d"></canvas>
+    <div class="vignette-overlay"></div>
+
+    <nav class="control-panel">
+        <a href="#home" class="nav-btn active" data-target="home">
+            <i class="fas fa-home"></i> <span>Home</span>
+        </a>
+        <a href="#projects" class="nav-btn" data-target="projects">
+            <i class="fas fa-project-diagram"></i> <span>Projects</span>
+        </a>
+        <a href="#stack" class="nav-btn" data-target="stack">
+            <i class="fas fa-layer-group"></i> <span>Skills</span>
+        </a>
+        <a href="#contact" class="nav-btn" data-target="contact">
+            <i class="fas fa-envelope"></i> <span>Contact</span>
+        </a>
+    </nav>
+
+    <div class="scroll-container">
+
+        <section id="home" class="panel-section">
+            <div class="glass-module main-hero">
+                <div class="hero-split">
+                    <div class="avatar-container">
+                        <img src="assets/img.jpg"
+                            alt="Developer Portrait" class="avatar-graphics">
+                        <div class="cyber-scan-line"></div>
+                        <div class="neon-halo"></div>
+                    </div>
+                    <div class="hero-intro">
+                        <div class="system-tag"><span class="neon-pulse"></span> STATUS: AVAILABLE FOR PROJECTS</div>
+                        <h1 class="gradient-text-neon">UMAIR TANVEER</h1>
+                        <p class="subtitle-dev">Engineering High-Performance Web Solutions</p>
+                        <p class="summary-text">
+                            I transform business ideas into fast, secure, and scalable digital products. Specializing in
+                            modern full-stack development, I build clean user interfaces and robust backends designed to
+                            help businesses grow, optimize workflows, and perform flawlessly.
+                        </p>
+                        <div class="quick-stats">
+                            <div class="stat-pill"><i class="fas fa-bolt token-cyan"></i> Ultra-Fast Performance</div>
+                            <div class="stat-pill"><i class="fas fa-shield-alt token-magenta"></i> Production-Grade
+                                Security</div>
+                            <div class="stat-pill"><i class="fas fa-code token-emerald"></i> Clean, Scalable Code</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="panel-section">
+            <div class="glass-module broad-panel">
+                <h2 class="section-heading"><i class="fas fa-terminal token-cyan"></i> Core Deployments</h2>
+                
+
+                    <div class="complex-grid">
+    <div class="interactive-node">
+        <div class="node-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=600&q=80" alt="Online Shop Preview">
+            <div class="node-overlay-glow"></div>
+        </div>
+        <div class="node-meta">
+            <h3>Online E-Commerce Shop</h3>
+            <p>
+                A user-friendly online retail store built to help small businesses sell products online. It features an easy-to-use digital shopping cart, a clean product display catalog, smooth search filters, and a secure payment checkout screen for customers.
+            </p>
+            <div class="project-summary-box" style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-matrix);">
+                <strong style="color: var(--neon-cyan); font-size: 0.85rem; font-family: var(--font-heading); display: block; margin-bottom: 0.5rem;">TOOLS & TECHNOLOGIES USED:</strong>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span class="tech-tag-pill">React (Frontend)</span>
+                    <span class="tech-tag-pill">Node.js (Backend)</span>
+                    <span class="tech-tag-pill">MongoDB (Database)</span>
+                    <span class="tech-tag-pill">Stripe (Payment System)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="interactive-node">
+        <div class="node-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80" alt="Gym and Fitness Website Preview">
+            <div class="node-overlay-glow"></div>
+        </div>
+        <div class="node-meta">
+            <h3>Fitness & Gym Center Website</h3>
+            <p>
+                A modern, high-energy website designed for fitness clubs and local gyms to attract new members. It includes interactive weekly workout schedules, membership plan pricing tables, trainer profile pages, and an easy online registration contact form.
+            </p>
+            <div class="project-summary-box" style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-matrix);">
+                <strong style="color: var(--neon-cyan); font-size: 0.85rem; font-family: var(--font-heading); display: block; margin-bottom: 0.5rem;">TOOLS & TECHNOLOGIES USED:</strong>
+                <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                    <span class="tech-tag-pill">HTML5 & CSS3</span>
+                    <span class="tech-tag-pill">JavaScript</span>
+                    <span class="tech-tag-pill">Bootstrap (Layout Design)</span>
+                    <span class="tech-tag-pill">MySQL (Member Data)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </section>
+
+        <section id="stack" class="panel-section">
+            <div class="glass-module broad-panel">
+                <h2 class="section-heading"><i class="fas fa-cubes token-magenta"></i> The Technical Stack</h2>
+                <div class="matrix-distribution">
+    <!-- MongoDB -->
+    <div class="matrix-card" style="--card-color: #47a248;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+            <i class="fas fa-database" style="margin-bottom: 0;"></i>
+            <span style="font-size: 0.75rem; background: rgba(71, 162, 72, 0.15); color: #47a248; padding: 0.25rem 0.6rem; border-radius: 4px; font-family: var(--font-heading);">PROFICIENT</span>
+        </div>
+        <h3>MongoDB (Database)</h3>
+        <p>
+             I am fully comfortable setting up, organizing, and linking databases for real-world projects. I write clean code to store customer accounts, product lists, and order histories securely so information loads instantly.
+        </p>
+    </div>
+
+    <!-- Express -->
+    <div class="matrix-card" style="--card-color: #828282;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+            <i class="fas fa-server" style="margin-bottom: 0;"></i>
+            <span style="font-size: 0.75rem; background: rgba(130, 130, 130, 0.15); color: #b5b5b5; padding: 0.25rem 0.6rem; border-radius: 4px; font-family: var(--font-heading);">PROFICIENT</span>
+        </div>
+        <h3>Express (Server Link)</h3>
+        <p>
+             I am fully capable of handling the server link that safely passes information back and forth between the design screens users see and the database. I build smooth data connections without relying on basic templates.
+        </p>
+    </div>
+
+    <!-- React -->
+    <div class="matrix-card" style="--card-color: #61dafb;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+            <i class="fab fa-react" style="margin-bottom: 0;"></i>
+            <span style="font-size: 0.75rem; background: rgba(97, 218, 251, 0.15); color: #61dafb; padding: 0.25rem 0.6rem; border-radius: 4px; font-family: var(--font-heading);">PROFICIENT</span>
+        </div>
+        <h3>React (Frontend Design)</h3>
+        <p>
+             I have strong hands-on experience building user interfaces. I can confidently turn web mockups into fully working, modern, interactive design layouts that scale well on both desktop and mobile screens.
+        </p>
+    </div>
+
+    <!-- Node.js -->
+    <div class="matrix-card" style="--card-color: #339933;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+            <i class="fab fa-node-js" style="margin-bottom: 0;"></i>
+            <span style="font-size: 0.75rem; background: rgba(51, 153, 51, 0.15); color: #339933; padding: 0.25rem 0.6rem; border-radius: 4px; font-family: var(--font-heading);">PROFICIENT</span>
+        </div>
+        <h3>Node.js (Backend Engine)</h3>
+        <p>
+             I can comfortably develop the main backend engine that handles calculations, contact forms, shopping carts, and active visitor traffic without system slowdowns or errors.
+        </p>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CONTACT -->
+<section id="contact" class="panel-section">
+    <div class="glass-module broad-panel contact-layout">
+        
+        <!-- Left Column: Contact Info Box -->
+        <div class="contact-info-box">
+            <h2 class="section-heading" style="margin-bottom: 1.5rem;"><i class="fas fa-id-card token-purple"></i> Get In Touch</h2>
+            <p class="form-instructions" style="margin-bottom: 2.5rem;">Have a project in mind or want to work together? Reach out directly through any of these channels.</p>
+            
+            <div class="info-links-wrapper">
+                <a href="mailto:your.email@example.com" class="info-item-card">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span>Email Me</span>
+                        <strong>umairtanveer1207@gmail.com</strong>
+                    </div>
+                </a>
+                
+                <a href="tel:+1234567890" class="info-item-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <span>Call / WhatsApp</span>
+                        <strong>+92-3488280328</strong>
+                    </div>
+                </a>
+            </div>
+
+            <div class="social-grid">
+                <a href="https://www.linkedin.com/in/umairtanveer57/" target="_blank" class="social-icon-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" class="social-icon-btn" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank" class="social-icon-btn" title="Fiverr"><i class="fas fa-briefcase"></i></a>
+            </div>
+        </div>
+
+        <!-- Right Column: Simple Form -->
+        <div class="contact-form-box">
+    <div class="contact-form-box">
+    <form id="contactForm"
+          class="high-tech-form"
+          action="https://formsubmit.co/umairtanveer1207@gmail.com"
+          method="POST">
+
+        <!-- Disable CAPTCHA -->
+        <input type="hidden" name="_captcha" value="false">
+
+        <!-- Subject of the email -->
+        <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+        <div class="input-container">
+            <input type="text" name="name" placeholder=" " required>
+            <label>Your Name</label>
+            <div class="accent-bar"></div>
+        </div>
+
+        <div class="input-container">
+            <input type="email" name="email" placeholder=" " required>
+            <label>Your Email Address</label>
+            <div class="accent-bar"></div>
+        </div>
+
+        <div class="input-container">
+            <textarea name="message" placeholder=" " rows="4" required></textarea>
+            <label>Your Message</label>
+            <div class="accent-bar"></div>
+        </div>
+
+        <button type="submit" class="transmit-button">
+            Send Message <i class="fas fa-paper-plane"></i>
+        </button>
+
+    </form>
+</div>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const form = this;
+    const button = form.querySelector("button");
+
+    button.disabled = true;
+    button.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+
+    try {
+        const response = await fetch(form.action, {
+            method: "POST",
+            body: new FormData(form),
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (response.ok) {
+            alert("✅ Thank you! Your message has been sent successfully.");
+            form.reset();
+        } else {
+            alert("❌ Failed to send message. Please try again.");
+        }
+    } catch (error) {
+        alert("❌ Network error. Please check your internet connection.");
+    }
+
+    button.disabled = false;
+    button.innerHTML = 'Send Message <i class="fas fa-paper-plane"></i>';
+});
+</script>
+</div>
+        </div>
+
+    </div>
+</section>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
